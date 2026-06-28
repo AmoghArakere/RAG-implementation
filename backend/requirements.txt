@@ -1,0 +1,8 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+lancedb==0.17.0
+pyarrow==18.1.0
+pymupdf==1.25.1
+openai==1.59.6
+python-dotenv==1.0.1
+python-multipart==0.0.20
